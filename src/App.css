@@ -1,42 +1,112 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make root full screen */
+html,
+body,
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  height: 100%;
+  width: 100%;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Body styling */
+body {
+  background-color: beige;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Center container */
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* Card */
+.password-box {
+  background-color: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  width: 450px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
 }
 
-.card {
-  padding: 2em;
+/* Input + button row */
+.input-row {
+  display: flex;
+  margin-bottom: 20px;
 }
 
-.read-the-docs {
-  color: #888;
+/* Password display */
+.password-display {
+  flex: 1;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 12px 0 0 12px;
+  border: none;
+  outline: none;
+  background: #e5e5e5;
+  color: #d35400;
+  font-weight: bold;
+}
+
+/* Copy button */
+.copy-btn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 0 12px 12px 0;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* Controls row */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: orange;
+  font-weight: 500;
+  flex-wrap: wrap;
+}
+
+/* Slider */
+.slider {
+  -webkit-appearance: none;
+  width: 150px;
+  height: 6px;
+  background: #ccc;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Slider thumb */
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #2563eb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Checkbox styling */
+.controls input[type="checkbox"] {
+  transform: scale(1.1);
+  cursor: pointer;
 }
